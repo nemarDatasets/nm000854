@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Varandas, Rui": {
+      "orcid": "0000-0002-0237-3412"
+    },
+    "Silveira, Inês": {
+      "orcid": "0000-0003-0675-3444"
+    },
+    "Gamboa, Hugo": {
+      "orcid": "0000-0002-4022-7424"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28194431.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cmpb.2025.108863",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000854",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000854",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS during learning states with a wearable sensor (Silveira et al. 2025)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "139 MB (19 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Continuous-wave fNIRS recordings from 18 participants (aged 18-28) acquired with a wearable PLUX biosignalsplux sensor during cognitive tasks designed to elicit different learning states. Raw red (660 nm) and infrared (860 nm) light intensity was recorded from two frontal sites (AF7, AF8) at 100 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, covering about 10 hours of data.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). The fNIRS sensors gave raw red and infrared light intensity at AF7 and AF8. Tables were converted to SNIRF 1.1 as CW amplitude channels without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "learning states"
+    },
+    {
+      "term": "wearable sensor"
+    },
+    {
+      "term": "cognitive processes"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "f9da86bb20ae113b47119d3ff34f6a07fb1074ceb6157831c719090c844831f6"
+}
