@@ -1,0 +1,524 @@
+{
+ "id": "figshare_28194431",
+ "n_files": 18,
+ "checked": 18,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 199849,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0018416002392768857
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-02_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 176732,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.001085798442363739
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-03_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 227306,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0006853669881820678
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-04_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 99.99999999999999,
+   "n_times": 148319,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0007440760731697081
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-05_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 99.99999999999999,
+   "n_times": 235827,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0013942793011665342
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-06_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 205506,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0008141845464706419
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-07_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 217601,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0016994208097457883
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-08_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 202175,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.001359410583972931
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-09_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 246415,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0013327807188034057
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-10_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 170997,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0013143807649612425
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-11_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 171973,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.001374855637550354
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-12_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 230728,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.002142879366874695
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-13_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 99.99999999999997,
+   "n_times": 146718,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0007914707064628601
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-14_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 209014,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0014250218868255614
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-15_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 165448,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0003043323755264282
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-16_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.00000000000001,
+   "n_times": 164330,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0009032562375068665
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-17_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 199849,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0018416002392768857
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-18_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 305920,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.001502139866352081
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 72
+ },
+ "sfreqs": [
+  99.99999999999997,
+  99.99999999999999,
+  100.0,
+  100.00000000000001
+ ],
+ "annotations_total": 0,
+ "verdict": "LOAD_OK",
+ "seconds": 1.6
+}

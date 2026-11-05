@@ -1,0 +1,934 @@
+{
+  "id": "figshare_28194431",
+  "cid": "figshare:28194431",
+  "format": "table",
+  "formats_seen": {
+    "table": 18,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 18,
+  "recordings": [
+    {
+      "bids": "sub-10/nirs/sub-10_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 170997,
+      "n_times_out": 170997,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 170997,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 1709.97,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 171973,
+      "n_times_out": 171973,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 171973,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 1719.73,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 230728,
+      "n_times_out": 230728,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 230728,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 2307.28,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 146718,
+      "n_times_out": 146718,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 146718,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 1467.18,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 209014,
+      "n_times_out": 209014,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 209014,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 2090.14,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 165448,
+      "n_times_out": 165448,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 165448,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 1654.48,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 164330,
+      "n_times_out": 164330,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 164330,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 1643.3,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 199849,
+      "n_times_out": 199849,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 199849,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 1998.49,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 305920,
+      "n_times_out": 305920,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 305920,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 3059.2,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-01/nirs/sub-01_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 199849,
+      "n_times_out": 199849,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 199849,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 1998.49,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 176732,
+      "n_times_out": 176732,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 176732,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 1767.32,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 227306,
+      "n_times_out": 227306,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 227306,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 2273.06,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 148319,
+      "n_times_out": 148319,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 148319,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 1483.19,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 235827,
+      "n_times_out": 235827,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 235827,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 2358.27,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 205506,
+      "n_times_out": 205506,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 205506,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 2055.06,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 217601,
+      "n_times_out": 217601,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 217601,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 2176.01,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 202175,
+      "n_times_out": 202175,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 202175,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 2021.75,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-unknown_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 246415,
+      "n_times_out": 246415,
+      "n_ch_src": 4,
+      "n_ch_out": 4,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 100.00000000009095,
+      "fs_out": 100.00000000009095,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 246415,
+      "mne_n_ch": 4,
+      "notes": [
+        "source/detector of each column as stated by the release (dataset config)",
+        "time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency))"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 100.0,
+      "duration_s": 2464.15,
+      "pos_dim": 0,
+      "n_channels": 4,
+      "types": {
+        "NIRSCWAMPLITUDE": 4
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 18
+  },
+  "subjects": 18,
+  "subjects_census": "18",
+  "subjects_expected": null,
+  "events_beyond_recording_ok": [],
+  "hours": 10.069,
+  "n_ok": 18,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 67.4,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        660,
+        860
+      ],
+      "confidence": "device-spec"
+    },
+    "sampling_frequency": {
+      "value": 100,
+      "confidence": "stated"
+    },
+    "device": {
+      "value": "PLUX biosignalsplux fNIRS sensor (2 sensors)",
+      "confidence": "stated"
+    },
+    "channel_kinds": {
+      "value": "raw intensity: red (660 nm), infrared (860 nm) per sensor",
+      "confidence": "stated"
+    },
+    "layout": {
+      "value": "space-separated, header; col0 Timestamp (Unix s, not used), then red_AF7, infrared_AF7, red_AF8, infrared_AF8; sensors S1-D1 at AF7, S2-D2 at AF8",
+      "confidence": "stated"
+    }
+  }
+}
