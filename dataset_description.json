@@ -1,0 +1,31 @@
+{
+  "Name": "fNIRS during learning states with a wearable sensor (Silveira et al. 2025)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Varandas, Rui",
+    "Silveira, Inês",
+    "Gamboa, Hugo"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.28194431.v1",
+    "https://figshare.com/articles/dataset/Learning_States/28194431",
+    "https://doi.org/10.1016/j.cmpb.2025.108863"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "9358c77f67",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.6084/m9.figshare.28194431.v1",
+      "URL": "https://figshare.com/articles/dataset/Learning_States/28194431"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cmpb.2025.108863)."
+}

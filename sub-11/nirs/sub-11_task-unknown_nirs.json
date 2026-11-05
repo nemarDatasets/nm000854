@@ -1,0 +1,47 @@
+{
+  "TaskName": "unknown",
+  "SamplingFrequency": 100.0,
+  "NIRSChannelCount": 4,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 1719.73,
+  "RecordingType": "continuous",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        660,
+        860
+      ],
+      "Confidence": "device-spec",
+      "Source": "https://www.creact.co.jp/measure/bio/biosignalsplux/file/fNIRS_Datasheet_new.pdf",
+      "Quote": "> Infrared emitter* >Peak emission: 860nm ... > Red emitter* >Peak emission: 660nm",
+      "Note": "datasheet REV B (FNIRS09022022, Feb 2022, before the recording); recording date 2023-04 (D3_S10 first Timestamp). PLUX biosignalsplux fNIRS sensor datasheets REV A (FNIRS25102017) and REV B (FNIRS09022022) both: infrared 860 nm, red 660 nm. Sister record D2 (figshare 28188143, same Cognitive Lab, same 'two biosignalsplux devices' and identical wording '(24 bits in the case of fNIRS)') and its paper (Sensors 2022, PMC9183003) state 660/860 nm, so the 24-bit wording does not indicate the later 950 nm sensor. Rejected: 660/950 nm (current PLUX fNIRS Pioneer product page, date of introduction unknown, no link to this lab's hardware)."
+    },
+    "sampling_frequency": {
+      "Value": 100,
+      "Confidence": "stated",
+      "Source": "https://api.figshare.com/v2/articles/28194431",
+      "Quote": "two biosignalsplux devices ... with a sampling frequency of 100 Hz a resolution of 16 bits (24 bits in the case of fNIRS)",
+      "Note": "Timestamp column agrees (census)"
+    },
+    "device": {
+      "Value": "PLUX biosignalsplux fNIRS sensor (2 sensors)",
+      "Confidence": "stated",
+      "Source": "figshare figshare_28194431",
+      "Quote": "two biosignalsplux devices from PLUX Wireless Biosignals"
+    },
+    "channel_kinds": {
+      "Value": "raw intensity: red (660 nm), infrared (860 nm) per sensor",
+      "Confidence": "stated",
+      "Source": "file header",
+      "Quote": "Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8",
+      "Note": "figshare: 'fNIRS (not converted to oxi and deoxiHb)'"
+    },
+    "layout": {
+      "Value": "space-separated, header; col0 Timestamp (Unix s, not used), then red_AF7, infrared_AF7, red_AF8, infrared_AF8; sensors S1-D1 at AF7, S2-D2 at AF8",
+      "Confidence": "stated",
+      "Source": "file header",
+      "Quote": "Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8"
+    }
+  }
+}

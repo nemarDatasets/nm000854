@@ -1,0 +1,48 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        660,
+        860
+      ],
+      "confidence": "device-spec",
+      "source": "https://www.creact.co.jp/measure/bio/biosignalsplux/file/fNIRS_Datasheet_new.pdf",
+      "quote": "> Infrared emitter* >Peak emission: 860nm ... > Red emitter* >Peak emission: 660nm",
+      "note": "datasheet REV B (FNIRS09022022, Feb 2022, before the recording); recording date 2023-04 (D3_S10 first Timestamp). PLUX biosignalsplux fNIRS sensor datasheets REV A (FNIRS25102017) and REV B (FNIRS09022022) both: infrared 860 nm, red 660 nm. Sister record D2 (figshare 28188143, same Cognitive Lab, same 'two biosignalsplux devices' and identical wording '(24 bits in the case of fNIRS)') and its paper (Sensors 2022, PMC9183003) state 660/860 nm, so the 24-bit wording does not indicate the later 950 nm sensor. Rejected: 660/950 nm (current PLUX fNIRS Pioneer product page, date of introduction unknown, no link to this lab's hardware)."
+    },
+    "sampling_frequency": {
+      "value": 100,
+      "confidence": "stated",
+      "source": "https://api.figshare.com/v2/articles/28194431",
+      "quote": "two biosignalsplux devices ... with a sampling frequency of 100 Hz a resolution of 16 bits (24 bits in the case of fNIRS)",
+      "note": "Timestamp column agrees (census)"
+    },
+    "device": {
+      "value": "PLUX biosignalsplux fNIRS sensor (2 sensors)",
+      "confidence": "stated",
+      "source": "figshare figshare_28194431",
+      "quote": "two biosignalsplux devices from PLUX Wireless Biosignals"
+    },
+    "channel_kinds": {
+      "value": "raw intensity: red (660 nm), infrared (860 nm) per sensor",
+      "confidence": "stated",
+      "source": "file header",
+      "quote": "Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8",
+      "note": "figshare: 'fNIRS (not converted to oxi and deoxiHb)'"
+    },
+    "layout": {
+      "value": "space-separated, header; col0 Timestamp (Unix s, not used), then red_AF7, infrared_AF7, red_AF8, infrared_AF8; sensors S1-D1 at AF7, S2-D2 at AF8",
+      "confidence": "stated",
+      "source": "file header",
+      "quote": "Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8"
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}
