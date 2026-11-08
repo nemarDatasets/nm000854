@@ -27,5 +27,8 @@
       "URL": "https://figshare.com/articles/dataset/Learning_States/28194431"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cmpb.2025.108863)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cmpb.2025.108863).",
+  "EthicsApprovals": [
+    "Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed."
+  ]
 }

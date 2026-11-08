@@ -43,5 +43,8 @@
       "Source": "file header",
       "Quote": "Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8"
     }
-  }
+  },
+  "Manufacturer": "PLUX",
+  "ManufacturersModelName": "biosignalsplux (fNIRS sensor)",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to F7, F8, over dorsolateral prefrontal cortex (see README)"
 }

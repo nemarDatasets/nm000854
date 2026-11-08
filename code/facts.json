@@ -35,6 +35,115 @@
       "confidence": "stated",
       "source": "file header",
       "quote": "Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8"
+    },
+    "device.make": {
+      "value": "PLUX",
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "monitored using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.model": {
+      "value": "biosignalsplux (fNIRS sensor)",
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "monitored using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.sampling_rate_hz": {
+      "value": 100,
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "monitored using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        660,
+        860
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cmpb.2025.108863, Methods, paragraph 72 (paper/report match 2026-11-08)",
+      "quote": "the two optodes emitted at 660 nm and 860 nm and the distance between the emitters and the detector was 2 cm",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.sd_distance_mm": {
+      "value": 20,
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cmpb.2025.108863, Methods, paragraph 72 (paper/report match 2026-11-08)",
+      "quote": "the two optodes emitted at 660 nm and 860 nm and the distance between the emitters and the detector was 2 cm",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.system": {
+      "value": "10-20",
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "EEG and fNIRS positioned around the F7 and F8 of the 10–20 system",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.anchors_10_20": {
+      "value": [
+        "F7",
+        "F8"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "EEG and fNIRS positioned around the F7 and F8 of the 10–20 system",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (the export headers label the channels AF7/AF8)"
+    },
+    "placement.regions": {
+      "value": [
+        "dorsolateral prefrontal cortex"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "EEG and fNIRS positioned around the F7 and F8 of the 10–20 system (dorsolateral prefrontal cortex is often used to assess CW and fatigue as well as cognitive states)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 18,
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "This study involved 18 volunteers, including 13 females, aged between 18 and 28 (M = 21.7, SD = 3.2).",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_mean": {
+      "value": 21.7,
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "This study involved 18 volunteers, including 13 females, aged between 18 and 28 (M = 21.7, SD = 3.2).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_sd": {
+      "value": 3.2,
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "This study involved 18 volunteers, including 13 females, aged between 18 and 28 (M = 21.7, SD = 3.2).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_range": {
+      "value": [
+        18,
+        28
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "This study involved 18 volunteers, including 13 females, aged between 18 and 28 (M = 21.7, SD = 3.2).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_unit": {
+      "value": "years",
+      "confidence": "paper",
+      "source": "paper doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "This study involved 18 volunteers, including 13 females, aged between 18 and 28 (M = 21.7, SD = 3.2).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (unit implied by the paper's 'years old' for the sibling datasets; stated ages 18-28)"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cmpb.2025.108863, Data labeling, paragraph 91 (paper/report match 2026-11-08)",
+      "quote": "Participants (biomedical engineering students or researchers)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {
