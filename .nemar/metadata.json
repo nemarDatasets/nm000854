@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during learning states with a wearable sensor (Silveira et al. 2025)",
+  "description": "This dataset contains fNIRS recordings from 18 participants (aged 18-28) collected with two PLUX biosignalsplux wearable sensors (AF7/AF8 sites) while they performed cognitive tasks designed to elicit different learning states. It comprises raw red (660 nm) and infrared (860 nm) light-intensity signals sampled at 100 Hz, about 10 hours in total. The data are converted to BIDS-NIRS (SNIRF) from the public figshare release, which is part of the Cognitive Lab multimodal biosignal and HCI dataset.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). The fNIRS sensors recorded raw red and infrared light intensity at frontal sites (AF7, AF8). Written informed consent was obtained, and the protocol was approved by the Ethics Committee of NOVA University of Lisbon.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Varandas, Rui": {
       "orcid": "0000-0002-0237-3412"
@@ -12,6 +17,28 @@
       "orcid": "0000-0002-4022-7424"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "learning states"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "cognitive processes"
+    },
+    {
+      "term": "biosignals"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.28194431.v1",
@@ -34,45 +61,26 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS during learning states with a wearable sensor (Silveira et al. 2025)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "139 MB (19 files)"
+    "1.19 GB (224 files)"
   ],
   "formats": [
+    ".DS_Store",
+    ".csv",
     ".json",
+    ".md",
+    ".pickle",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Continuous-wave fNIRS recordings from 18 participants (aged 18-28) acquired with a wearable PLUX biosignalsplux sensor during cognitive tasks designed to elicit different learning states. Raw red (660 nm) and infrared (860 nm) light intensity was recorded from two frontal sites (AF7, AF8) at 100 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, covering about 10 hours of data.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). The fNIRS sensors gave raw red and infrared light intensity at AF7 and AF8. Tables were converted to SNIRF 1.1 as CW amplitude channels without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "learning states"
-    },
-    {
-      "term": "wearable sensor"
-    },
-    {
-      "term": "cognitive processes"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "f9da86bb20ae113b47119d3ff34f6a07fb1074ceb6157831c719090c844831f6"
+  "source_hash": "58cac86b5099d13d850bef56282db811c69b50f4a803c74e1e6a8e6e035bfeb2"
 }
