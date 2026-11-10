@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during learning states with a wearable sensor (Silveira et al. 2025)",
-  "description": "This dataset contains fNIRS recordings from 18 participants (aged 18-28) collected with two PLUX biosignalsplux wearable sensors (AF7/AF8 sites) while they performed cognitive tasks designed to elicit different learning states. It comprises raw red (660 nm) and infrared (860 nm) light-intensity signals sampled at 100 Hz, about 10 hours in total. The data are converted to BIDS-NIRS (SNIRF) from the public figshare release, which is part of the Cognitive Lab multimodal biosignal and HCI dataset.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). The fNIRS sensors recorded raw red and infrared light intensity at frontal sites (AF7, AF8). Written informed consent was obtained, and the protocol was approved by the Ethics Committee of NOVA University of Lisbon.",
+  "description": "This dataset contains wearable functional near-infrared spectroscopy (fNIRS) recordings from 18 participants (aged 18-28) collected during cognitive tasks designed to elicit different learning states. Signals were acquired with two PLUX biosignalsplux fNIRS sensors (red 660 nm and infrared 860 nm raw light intensity, at AF7 and AF8 sites) at 100 Hz. The data are a BIDS-NIRS (SNIRF) conversion of the public Learning States release from the Cognitive Lab collection.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). Raw red and infrared light intensity was recorded from two fNIRS sensors placed near AF7 and AF8, and was not converted to oxygenated or deoxygenated hemoglobin. Tables were converted to SNIRF as continuous-wave amplitude channels with values unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,10 +33,12 @@
       "term": "wearable sensors"
     },
     {
-      "term": "cognitive processes"
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
     },
     {
-      "term": "biosignals"
+      "term": "cognitive processes"
     }
   ],
   "related_identifiers": [
@@ -82,5 +84,11 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "58cac86b5099d13d850bef56282db811c69b50f4a803c74e1e6a8e6e035bfeb2"
+  "funding_references": [
+    {
+      "funder_name": "Fundação para a Ciência e Tecnologia",
+      "award_number": "PD/BDE/150304/2019"
+    }
+  ],
+  "source_hash": "aa1173fd35edffc949bd9be6569f6e2152e5ce1c3da087ebfe3f0b55837062c6"
 }
