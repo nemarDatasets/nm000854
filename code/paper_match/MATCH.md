@@ -2,7 +2,7 @@
 
 - Paper: Inês Silveira (first author) (2025). Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation. Computer Methods and Programs in Biomedicine. https://doi.org/10.1016/j.cmpb.2025.108863
 - Association: confirmed (data statement: figshare 'Learning States' record = Dataset 3 (LS) of the paper / deposit ReferencesAndLinks figshare 10.6084/m9.figshare.28194431.v1 and https: [...]; N: Dataset 3: 18 participants / deposit 18 sub-* folders, 18 recordings; task: interactive Jupyter Notebook lesson with learning-state self-reports / deposit TaskName unknown; device: PLUX biosignalsplux fNIRS sensor, 660/860 nm, 2 cm, 100 Hz, around F7/F8 / deposit PLUX export, red/infrared at AF7/AF8 labels, 100 Hz, 2 pairs; authors: Inês Silveira (first author), Varandas R., Gamboa H. / deposit Authors: Varandas, Rui; Silveira, Inês; Gamboa, Hugo).
-- Match made by the facts lane against commit f892a7b4749ee4e937fd3d1fb419641532b38d2b; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit f892a7b4749e of this dataset.
 - Licence of the copy used: tdm-only (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
