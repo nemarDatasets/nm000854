@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during learning states with a wearable sensor (Silveira et al. 2025)",
-  "description": "This dataset contains wearable functional near-infrared spectroscopy (fNIRS) recordings from 18 participants (aged 18-28) collected during cognitive tasks designed to elicit different learning states. Signals were acquired with two PLUX biosignalsplux fNIRS sensors (red 660 nm and infrared 860 nm raw light intensity, at AF7 and AF8 sites) at 100 Hz. The data are a BIDS-NIRS (SNIRF) conversion of the public Learning States release from the Cognitive Lab collection.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). Raw red and infrared light intensity was recorded from two fNIRS sensors placed near AF7 and AF8, and was not converted to oxygenated or deoxygenated hemoglobin. Tables were converted to SNIRF as continuous-wave amplitude channels with values unchanged.",
+  "title": "Wearable fNIRS, EEG, ECG, EDA, respiration and motion during learning in a programming lesson (Silveira et al. 2025)",
+  "description": "This dataset contains wearable fNIRS recordings from 18 participants (aged 18-28) acquired while they carried out learning tasks in a programming lesson. Two PLUX biosignalsplux devices recorded raw red (660 nm) and infrared (860 nm) light intensity at 100 Hz from two frontal sensors (AF7, AF8). The data were converted to BIDS-NIRS (SNIRF) from the public Cognitive Lab release. The original release also contains EEG, ECG, EDA, respiration and motion signals, which were not converted here.",
+  "methods_description": "Physiological signals were monitored with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at a sampling frequency of 100 Hz, with 16-bit resolution (24-bit for fNIRS). Raw red and infrared light intensity was recorded from two frontal fNIRS sensors during learning tasks. The recordings were converted to SNIRF as continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,15 +22,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "learning states"
-    },
-    {
-      "term": "wearable sensors"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "Learning",
@@ -38,7 +30,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
     },
     {
-      "term": "cognitive processes"
+      "term": "wearable sensors"
+    },
+    {
+      "term": "programming lesson"
+    },
+    {
+      "term": "biosignals"
     }
   ],
   "related_identifiers": [
@@ -63,6 +61,12 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Fundação para a Ciência e Tecnologia",
+      "award_number": "PD/BDE/150304/2019"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -84,11 +88,5 @@
     ".tsv",
     ".txt"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Fundação para a Ciência e Tecnologia",
-      "award_number": "PD/BDE/150304/2019"
-    }
-  ],
-  "source_hash": "aa1173fd35edffc949bd9be6569f6e2152e5ce1c3da087ebfe3f0b55837062c6"
+  "source_hash": "cf07081998bf5bf42c9231a52904f921c75bf70d13805abffc8b397fe31bec2a"
 }
