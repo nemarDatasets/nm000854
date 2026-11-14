@@ -1,3 +1,9 @@
+1.0.5
+  - Name changed to "Wearable fNIRS, EEG, ECG, EDA, respiration and motion during learning in a programming lesson (Silveira et al. 2025)" (was "fNIRS during learning states with a wearable sensor (Silveira et al. 2025)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+  - participants.tsv: sex column added from the release participant file (F/M as defined by the file's footnote; 2 values unknown in the file are n/a)
+
 1.0.4
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
