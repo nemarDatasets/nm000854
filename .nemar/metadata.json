@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Wearable fNIRS, EEG, ECG, EDA, respiration and motion during learning in a programming lesson (Silveira et al. 2025)",
-  "description": "This dataset contains wearable fNIRS recordings from 18 participants (aged 18-28) acquired while they carried out learning tasks in a programming lesson. Two PLUX biosignalsplux devices recorded raw red (660 nm) and infrared (860 nm) light intensity at 100 Hz from two frontal sensors (AF7, AF8). The data were converted to BIDS-NIRS (SNIRF) from the public Cognitive Lab release. The original release also contains EEG, ECG, EDA, respiration and motion signals, which were not converted here.",
-  "methods_description": "Physiological signals were monitored with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at a sampling frequency of 100 Hz, with 16-bit resolution (24-bit for fNIRS). Raw red and infrared light intensity was recorded from two frontal fNIRS sensors during learning tasks. The recordings were converted to SNIRF as continuous-wave amplitude channels without filtering or resampling.",
+  "description": "This dataset contains wearable fNIRS recordings from 18 participants (aged 18-28) collected while they carried out learning tasks in a programming lesson. Light intensity was recorded at 660 nm and 860 nm from two frontal sensors (AF7, AF8) at 100 Hz using PLUX biosignalsplux devices. It is a BIDS-NIRS (SNIRF) conversion of the 'Learning States' release, which forms part of the Cognitive Lab collection of multimodal biosignals and HCI features. Only the fNIRS table files were converted.",
+  "methods_description": "Physiological signals were monitored with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz and 16-bit resolution (24-bit for fNIRS) while participants performed interactive programming tasks. The fNIRS sensors recorded raw red (660 nm) and infrared (860 nm) light intensity. The raw tables were converted to SNIRF 1.1 CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,21 +22,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+      "term": "learning"
+    },
+    {
+      "term": "programming education"
     },
     {
       "term": "wearable sensors"
     },
     {
-      "term": "programming lesson"
+      "term": "biosignals"
     },
     {
-      "term": "biosignals"
+      "term": "cognitive processes"
     }
   ],
   "related_identifiers": [
@@ -88,5 +91,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "cf07081998bf5bf42c9231a52904f921c75bf70d13805abffc8b397fe31bec2a"
+  "source_hash": "facd744e3adb441daede2b72a4e152048f77d2d5305cbc5b4ea06fe55d6bc01f"
 }
