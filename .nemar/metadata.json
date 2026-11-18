@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Wearable fNIRS, EEG, ECG, EDA, respiration and motion during learning in a programming lesson (Silveira et al. 2025)",
-  "description": "This dataset contains wearable fNIRS recordings from 18 participants (aged 18-28) acquired with PLUX biosignalsplux sensors during a programming lesson designed to elicit learning states. It is a BIDS-NIRS (SNIRF) conversion of the public 'Learning States' release, which belongs to the Cognitive Lab collection of biosignals and HCI features for studying cognitive processes. Raw red (660 nm) and infrared (860 nm) light intensity was recorded at 100 Hz from two frontal sensors (AF7, AF8). The original release also includes EEG, ECG, EDA, respiration and motion signals, which were not converted.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz and 16-bit resolution (24-bit for fNIRS) while participants performed interactive programming tasks. The fNIRS data are raw red and infrared light intensities from two sensors, converted unchanged to SNIRF continuous-wave amplitude channels.",
+  "description": "This dataset provides wearable fNIRS recordings from 18 participants (aged 18-28) collected during a programming lesson designed to elicit learning states. Signals were acquired with PLUX biosignalsplux devices at 100 Hz, and two fNIRS sensors (AF7, AF8) recorded red and infrared raw light intensity. The data are a BIDS-NIRS (SNIRF) conversion of the public 'Learning States' release, which is part of the Cognitive Lab collection of biosignals and HCI features.",
+  "methods_description": "Physiological signals were monitored with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz and 16-bit resolution (24-bit for fNIRS) while participants performed tasks in an interactive programming lesson. fNIRS raw red (660 nm) and infrared (860 nm) intensities were recorded from two frontal sensors and converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,18 +22,17 @@
       "term": "fNIRS"
     },
     {
-      "term": "wearable sensors"
-    },
-    {
-      "term": "learning"
-    },
-    {
-      "term": "Electroencephalography",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "cognitive states"
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+    },
+    {
+      "term": "wearable sensors"
     },
     {
       "term": "programming education"
@@ -91,5 +90,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "6baad1d60053961c4f619fbe936d361e86539fedaf7000e9c9e411cf41402a5f"
+  "source_hash": "954851a27d5ab6aedf4a436c4fd004d236759ee32f9d21e38021b0c9fb0261c4"
 }
