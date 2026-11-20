@@ -1,5 +1,5 @@
 {
-  "Name": "Wearable fNIRS, EEG, ECG, EDA, respiration and motion during learning in a programming lesson (Silveira et al. 2025)",
+  "Name": "Learning States (fNIRS): Physiological signals during cognitive tasks",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
