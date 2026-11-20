@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Wearable fNIRS, EEG, ECG, EDA, respiration and motion during learning in a programming lesson (Silveira et al. 2025)",
-  "description": "This dataset provides wearable fNIRS recordings from 18 participants (aged 18-28) collected during a programming lesson designed to elicit learning states. Signals were acquired with PLUX biosignalsplux devices at 100 Hz, and two fNIRS sensors (AF7, AF8) recorded red and infrared raw light intensity. The data are a BIDS-NIRS (SNIRF) conversion of the public 'Learning States' release, which is part of the Cognitive Lab collection of biosignals and HCI features.",
-  "methods_description": "Physiological signals were monitored with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz and 16-bit resolution (24-bit for fNIRS) while participants performed tasks in an interactive programming lesson. fNIRS raw red (660 nm) and infrared (860 nm) intensities were recorded from two frontal sensors and converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
+  "title": "Learning States (fNIRS): Physiological signals during cognitive tasks",
+  "description": "This dataset contains fNIRS recordings from 18 participants (18-28 years) collected during cognitive tasks, with a total duration of about 10 hours. Raw red (660 nm) and infrared (860 nm) light intensity was acquired at 100 Hz from two frontal sensors (AF7, AF8) using PLUX biosignalsplux devices. It is the BIDS-NIRS (SNIRF) conversion of the 'Learning States' release, which corresponds to Dataset 3 of the Cognitive Lab biosignal and HCI feature collection.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). Two fNIRS sensors recorded raw red and infrared light intensity while participants performed interactive cognitive tasks. The original tables were converted to SNIRF 1.1 CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,18 +27,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+      "term": "cognitive tasks"
     },
     {
-      "term": "wearable sensors"
+      "term": "learning states"
     },
     {
-      "term": "programming education"
+      "term": "physiological signals"
     },
     {
-      "term": "biosignals"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -88,7 +86,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "954851a27d5ab6aedf4a436c4fd004d236759ee32f9d21e38021b0c9fb0261c4"
+  "source_hash": "ed7f9f514c21893dfb435e1d97ec3ef199075c42afd8ce95a2b099ed920aa037"
 }
