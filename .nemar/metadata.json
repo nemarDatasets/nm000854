@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Learning States (fNIRS): Physiological signals during cognitive tasks",
-  "description": "This dataset contains fNIRS recordings from 18 participants (18-28 years) collected during cognitive tasks, with a total duration of about 10 hours. Raw red (660 nm) and infrared (860 nm) light intensity was acquired at 100 Hz from two frontal sensors (AF7, AF8) using PLUX biosignalsplux devices. It is the BIDS-NIRS (SNIRF) conversion of the 'Learning States' release, which corresponds to Dataset 3 of the Cognitive Lab biosignal and HCI feature collection.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). Two fNIRS sensors recorded raw red and infrared light intensity while participants performed interactive cognitive tasks. The original tables were converted to SNIRF 1.1 CW amplitude channels without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings from 18 participants (aged 18-28) collected while they performed cognitive tasks, as part of the Cognitive Lab resource, where it is the 'Learning States' dataset. Raw red (660 nm) and infrared (860 nm) light intensity was recorded at 100 Hz from two forehead sensors (AF7, AF8) with PLUX biosignalsplux devices. This copy is converted to BIDS-NIRS (SNIRF) and totals about 10 hours of recordings.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). The fNIRS sensors recorded raw red and infrared light intensity at two forehead sites (AF7, AF8) while participants performed interactive cognitive tasks. The original table files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,10 +33,10 @@
       "term": "learning states"
     },
     {
-      "term": "physiological signals"
+      "term": "biosignals"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "human-computer interaction"
     }
   ],
   "related_identifiers": [
@@ -76,7 +76,6 @@
     "1.19 GB (224 files)"
   ],
   "formats": [
-    ".DS_Store",
     ".csv",
     ".json",
     ".md",
@@ -89,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ed7f9f514c21893dfb435e1d97ec3ef199075c42afd8ce95a2b099ed920aa037"
+  "source_hash": "0d191d4b16859c6e150f93db7b562bbcf4dd7214c4059b9427baf28dd9251075"
 }
