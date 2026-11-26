@@ -1,3 +1,7 @@
+1.0.10 2026-11-26
+  - Privacy hygiene: removed the macOS Finder file `sourcedata/figshare_28194431/.DS_Store` (tooling debris of the source release; no data).
+  - Privacy hygiene: replaced the personal Voyager home path in the PATH line of `code/pipeline/fnirs_deposit.sh` with `$HOME/bin`. No data changed.
+
 1.0.9
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
