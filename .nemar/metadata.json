@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Learning States (fNIRS): Physiological signals during cognitive tasks",
-  "description": "This dataset contains fNIRS recordings from 18 participants (aged 18-28) collected while they performed cognitive tasks, as part of the Cognitive Lab resource, where it is the 'Learning States' dataset. Raw red (660 nm) and infrared (860 nm) light intensity was recorded at 100 Hz from two forehead sensors (AF7, AF8) with PLUX biosignalsplux devices. This copy is converted to BIDS-NIRS (SNIRF) and totals about 10 hours of recordings.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). The fNIRS sensors recorded raw red and infrared light intensity at two forehead sites (AF7, AF8) while participants performed interactive cognitive tasks. The original table files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains raw continuous-wave fNIRS recordings from 18 participants (aged 18-28) collected while they performed cognitive tasks, as part of the Cognitive Lab biosignal collection (Learning States, Dataset 3). Signals were acquired at 100 Hz with PLUX biosignalsplux fNIRS sensors at two frontal sites (AF7, AF8), using red and infrared light intensity channels. This copy is converted to BIDS-NIRS (SNIRF) from the public figshare release, totalling about 10 hours of data.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz and 16-bit resolution (24-bit for fNIRS) while participants performed interactive cognitive tasks. The fNIRS sensors recorded raw red (660 nm) and infrared (860 nm) light intensity at two frontal sites. Raw tables were converted unchanged to SNIRF 1.1 CW amplitude channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,9 +22,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "cognitive tasks"
@@ -33,10 +31,10 @@
       "term": "learning states"
     },
     {
-      "term": "biosignals"
+      "term": "physiological signals"
     },
     {
-      "term": "human-computer interaction"
+      "term": "biosignals"
     }
   ],
   "related_identifiers": [
@@ -88,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0d191d4b16859c6e150f93db7b562bbcf4dd7214c4059b9427baf28dd9251075"
+  "source_hash": "c61ed1542f23434d37ce1e5248a252153389b7351fa64df3bc033dfca138bd8d"
 }
