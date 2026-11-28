@@ -38,7 +38,6 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - PLUX biosignalsplux fNIRS export: space-separated text, header 'Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8', one row per sample at 100 Hz; raw red (660 nm) and infrared (860 nm) light intensity of two sensors (AF7, AF8).
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 18 of 18 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: source/detector of each column as stated by the release (dataset config); time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency)).
 
 ## Data provenance
@@ -99,3 +98,6 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Overlap, identical recordings and missing values (checked 2026-11-28)
 - Identical recordings inside this dataset: 1 groups (2 files) hold exactly the same data values under different labels (for example sub-01_task-unknown = sub-17_task-unknown); all groups are listed in code/identical_recordings.tsv. The converter writes one output per source file and compared every output with its source file (equal), so these files have identical content in the release; which label is the right one is not known.
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 18 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
