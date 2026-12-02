@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Learning States",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 18 healthy participants (aged 18-28) performing cognitive tasks, acquired with PLUX biosignalsplux devices as part of the Cognitive Lab data collection. The release contains raw red (660 nm) and infrared (860 nm) light intensity from two frontal sensors (AF7, AF8) sampled at 100 Hz, totalling about 10 hours. This copy is a signal-identical BIDS-NIRS (SNIRF) conversion of the original figshare release.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz with 16-bit resolution (24 bits for fNIRS). The fNIRS sensors recorded raw red and infrared light intensity at frontal sites AF7 and AF8. Written informed consent was obtained and procedures were approved by the Ethics Committee of NOVA University of Lisbon.",
+  "title": "Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of the Cognitive Lab 'Learning States' release. It contains continuous-wave fNIRS recordings from two frontal sensors (AF7, AF8) in 18 participants aged 18-28 years, acquired with PLUX biosignalsplux devices while the participants performed cognitive tasks. The signals are unchanged from the source release, which also contains other biosignal modalities that were not converted.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz. Resolution was 16 bits, or 24 bits for fNIRS. The fNIRS sensors recorded raw red (660 nm) and infrared (860 nm) light intensity at two frontal sites. The tables were converted to SNIRF as CW amplitude channels without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,13 +27,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "cognitive processes"
-    },
-    {
       "term": "biosignals"
     },
     {
-      "term": "human-computer interaction"
+      "term": "learning states"
+    },
+    {
+      "term": "cognitive processes"
     },
     {
       "term": "SNIRF"
@@ -76,10 +76,8 @@
     "1.33 GB (242 files)"
   ],
   "formats": [
-    ".csv",
     ".json",
     ".md",
-    ".pickle",
     ".py",
     ".sh",
     ".snirf",
@@ -87,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1ef360c16a7564377979d3ec9ca7a4ea1b2199016ce04fb8a6956ad569ff5a67"
+  "source_hash": "ec1510c5eb0633f03fb7907559e740178a44bce02faa7ef210bddd3f0b43c78f"
 }
