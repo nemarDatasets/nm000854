@@ -1,4 +1,4 @@
-# Learning States (fNIRS)
+# Learning States
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cmpb.2025.108863-blue)](https://doi.org/10.1016/j.cmpb.2025.108863)
 
@@ -7,6 +7,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 ## Original description (repository metadata, shortened)
 
 3. Learning statesWhile executing the proposed tasks, the participants’ physiological signals were monitored using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz a resolution of 16 bits (24 bits in the case of fNIRS). Six different [...]
+
+
+## Citation and contact
+
+Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Learning States". https://figshare.com/articles/dataset/Learning_States/28194431. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -17,6 +22,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1016/j.cmpb.2025.108863 (Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation) [paper link (confirmed, repo)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed..
+
+
+## At a glance
+
+- 18 participant(s); 18 SNIRF recording(s); task(s): unknown; device (sidecar): PLUX biosignalsplux (fNIRS sensor); sampling 100.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

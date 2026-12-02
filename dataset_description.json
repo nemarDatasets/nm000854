@@ -1,5 +1,5 @@
 {
-  "Name": "Learning States (fNIRS): Physiological signals during cognitive tasks",
+  "Name": "Learning States",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -23,7 +23,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.28194431.v1",
+      "DOI": "10.6084/m9.figshare.28194431.v1",
       "URL": "https://figshare.com/articles/dataset/Learning_States/28194431"
     }
   ],
@@ -34,5 +34,5 @@
   "Funding": [
     "Fundação para a Ciência e Tecnologia, PD/BDE/150304/2019"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
