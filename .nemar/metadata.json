@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Learning States (fNIRS): Physiological signals during cognitive tasks",
-  "description": "This dataset contains raw fNIRS recordings from 18 participants (aged 18-28) acquired during cognitive tasks, referred to as the Learning States dataset (Dataset 3) of the Cognitive Lab collection. Signals were recorded at 100 Hz with two PLUX biosignalsplux fNIRS sensors placed at frontal sites (AF7/AF8), providing red and infrared light intensity. This copy converts the original figshare release to BIDS-NIRS (SNIRF), totalling about 10 hours of recordings.",
-  "methods_description": "Physiological signals were monitored with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at a 100 Hz sampling frequency, with 16-bit resolution (24-bit for fNIRS). Raw red (660 nm) and infrared (860 nm) light intensity was recorded from two frontal sensors and converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
+  "title": "Learning States",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 18 healthy participants (aged 18-28) performing cognitive tasks, acquired with PLUX biosignalsplux devices as part of the Cognitive Lab data collection. The release contains raw red (660 nm) and infrared (860 nm) light intensity from two frontal sensors (AF7, AF8) sampled at 100 Hz, totalling about 10 hours. This copy is a signal-identical BIDS-NIRS (SNIRF) conversion of the original figshare release.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz with 16-bit resolution (24 bits for fNIRS). The fNIRS sensors recorded raw red and infrared light intensity at frontal sites AF7 and AF8. Written informed consent was obtained and procedures were approved by the Ethics Committee of NOVA University of Lisbon.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,16 +27,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "cognitive tasks"
-    },
-    {
-      "term": "learning states"
+      "term": "cognitive processes"
     },
     {
       "term": "biosignals"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "human-computer interaction"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -80,7 +80,6 @@
     ".json",
     ".md",
     ".pickle",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -88,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4e76df2273803b1b0c5b93f988e7b2509e1c814240d4c91faededeee6a1f69df"
+  "source_hash": "1ef360c16a7564377979d3ec9ca7a4ea1b2199016ce04fb8a6956ad569ff5a67"
 }
