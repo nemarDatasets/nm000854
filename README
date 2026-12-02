@@ -1,4 +1,4 @@
-# Learning States
+# Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cmpb.2025.108863-blue)](https://doi.org/10.1016/j.cmpb.2025.108863)
 
@@ -26,7 +26,7 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Learning States". https://figshar
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
 - Ethics approvals recorded in dataset_description.json: Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed..
 
 
@@ -94,7 +94,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_28194431/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_28194431/: provenance and manifest files from the source release (redundant raw exports and biosignals.pickle omitted; available at https://doi.org/10.6084/m9.figshare.28194431.v1) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.

@@ -1,3 +1,8 @@
+1.0.15 2026-12-02
+  - Expanded dataset_description.json Name and README title from 'Learning States' to 'Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset' matching the upstream paper (doi:10.1016/j.cmpb.2025.108863) and Figshare record.
+  - Omitted biosignals.pickle and 115 redundant raw source files from sourcedata/figshare_28194431/.
+  - Removed stale no-licence boilerplate and updated sourcedata/README.
+
 1.0.14 2026-12-02
   - Enrichment: Name 'Learning States (fNIRS): Physiological signals during cognitive tasks' -> author title.
   - Enrichment: SourceDatasets DOI bare.

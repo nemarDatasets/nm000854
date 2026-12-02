@@ -1,5 +1,5 @@
 {
-  "Name": "Learning States",
+  "Name": "Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -34,5 +34,5 @@
   "Funding": [
     "Fundação para a Ciência e Tecnologia, PD/BDE/150304/2019"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }
