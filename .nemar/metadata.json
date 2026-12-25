@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of the Cognitive Lab 'Learning States' release. It contains continuous-wave fNIRS recordings from two frontal sensors (AF7, AF8) in 18 participants aged 18-28 years, acquired with PLUX biosignalsplux devices while the participants performed cognitive tasks. The signals are unchanged from the source release, which also contains other biosignal modalities that were not converted.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz. Resolution was 16 bits, or 24 bits for fNIRS. The fNIRS sensors recorded raw red (660 nm) and infrared (860 nm) light intensity at two frontal sites. The tables were converted to SNIRF as CW amplitude channels without filtering, resampling or rescaling.",
+  "description": "A BIDS-NIRS conversion of the Cognitive Lab 'Learning States' release, containing continuous-wave fNIRS recordings from 18 participants (aged 18-28) acquired with PLUX biosignalsplux devices. Raw red (660 nm) and infrared (860 nm) light intensity was recorded at 100 Hz from two forehead sensors (AF7, AF8) while participants performed cognitive tasks. The conversion to SNIRF is signal-identical to the original figshare release.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz and 16-bit resolution (24-bit for fNIRS). The raw red and infrared light intensities from two fNIRS sensors were converted from text tables to SNIRF 1.1 as CW amplitude channels without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,19 +24,20 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "biosignals"
-    },
-    {
-      "term": "learning states"
     },
     {
       "term": "cognitive processes"
     },
     {
-      "term": "SNIRF"
+      "term": "learning states"
+    },
+    {
+      "term": "biosignals"
+    },
+    {
+      "term": "wearable sensors"
     }
   ],
   "related_identifiers": [
@@ -85,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ec1510c5eb0633f03fb7907559e740178a44bce02faa7ef210bddd3f0b43c78f"
+  "source_hash": "f94c4af95a48797ef24129f498a65b4e74efd07a53d9cbcec16f9ff5c2474c79"
 }
