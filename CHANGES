@@ -1,9 +1,9 @@
 1.0.16	2026-12-25
-  - Name changed to "Learning States (fNIRS recordings)": the source title plus the modality held here.
+  - Name changed to "Learning States (Varandas et al., 2025)": the source title plus its authors and year.
   - Task label changed from "unknown" to "learningstates" in file names, sidecars and quality tables; the README describes the task.
   - README lists what was converted and what stays at the source, and says that no condition labels are kept.
   - README reports at the top that sub-01 and sub-17 hold the same recording, as in the source files.
-  - Recording month removed from a provenance note in the *_nirs.json sidecars.
+  - Internal provenance block removed from the *_nirs.json sidecars; the README table gives the basis of each value.
   - CHANGES: dates added to versions 1.0.0 to 1.0.9 from the commit history.
   - README rewritten against the files in this version: current contents only, no statements about files that are no longer here.
   - code/: contact addresses and absolute storage paths replaced by placeholders; conversion/run.sh now reads a downloaded copy of the source release.
@@ -13,8 +13,8 @@
 1.0.15	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Expanded dataset_description.json Name and README title from 'Learning States' to 'Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset' matching the upstream paper (doi:10.1016/j.cmpb.2025.108863) and Figshare record.
-  - Omitted biosignals.pickle and 115 redundant raw source files from sourcedata/figshare_28194431/.
-  - Removed stale no-licence boilerplate and updated sourcedata/README.
+  - Omitted biosignals.pickle and 115 redundant raw source files from figshare_28194431/ in sourcedata.
+  - Removed stale no-licence boilerplate and updated README in sourcedata.
 
 1.0.14	2026-12-02
   - Enrichment: Name 'Learning States (fNIRS): Physiological signals during cognitive tasks' -> author title.
@@ -26,8 +26,8 @@
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13	2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
-  - sourcedata/README: heading no longer calls this copy private.
+  - README: the mapping from source codes to BIDS labels is stated to be in subject_map.tsv in sourcedata (it said the mapping was not included).
+  - README in sourcedata: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
@@ -39,11 +39,11 @@
   - README: 1 groups of identical recordings documented; list added as code/identical_recordings.tsv. No data file changed.
 
 1.0.10	2026-11-26
-  - Privacy hygiene: removed the macOS Finder file `sourcedata/figshare_28194431/.DS_Store` (tooling debris of the source release; no data).
+  - Privacy hygiene: removed the macOS Finder file figshare_28194431/.DS_Store in sourcedata (tooling debris of the source release; no data).
   - Privacy hygiene: replaced the personal Voyager home path in the PATH line of `code/pipeline/fnirs_deposit.sh` with `$HOME/bin`. No data changed.
 
 1.0.9	2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - LICENCE-source.txt in sourcedata: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
 1.0.8	2026-11-18
   - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
@@ -76,7 +76,7 @@
   - code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (217 files, 1,192,499,614 bytes; 17 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (217 files, 1,192,499,614 bytes; 17 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (README in sourcedata).
   - code/ added: converter snapshot 9358c77f67, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.

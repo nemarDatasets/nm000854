@@ -1,4 +1,4 @@
-# Learning States (fNIRS recordings)
+# Learning States (Varandas et al., 2025)
 
 Raw functional near-infrared spectroscopy (fNIRS) recordings from 18 participant folders of the public "Learning States" release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release and paper.
 

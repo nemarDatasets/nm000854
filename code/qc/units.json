@@ -1,7 +1,7 @@
 {
  "id": "figshare_28194431",
  "qc_version": "qc-1",
- "tree": "/path/to/project/fnirs-bids-20261104/work/figshare_28194431/bids",
+ "tree": "/path/to/project/fnirs-bids-20261104/workdir/figshare_28194431/bids",
  "n_recordings": 18,
  "n_read": 18,
  "read_errors": [],

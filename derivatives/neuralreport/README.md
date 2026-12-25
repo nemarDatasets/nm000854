@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Learning States (fNIRS recordings)`.
+Automated signal quality and feasibility summary for `Learning States (Varandas et al., 2025)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS
