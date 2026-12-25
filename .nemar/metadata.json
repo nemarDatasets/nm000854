@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset",
-  "description": "A BIDS-NIRS conversion of the Cognitive Lab 'Learning States' release, containing continuous-wave fNIRS recordings from 18 participants (aged 18-28) acquired with PLUX biosignalsplux devices. Raw red (660 nm) and infrared (860 nm) light intensity was recorded at 100 Hz from two forehead sensors (AF7, AF8) while participants performed cognitive tasks. The conversion to SNIRF is signal-identical to the original figshare release.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz and 16-bit resolution (24-bit for fNIRS). The raw red and infrared light intensities from two fNIRS sensors were converted from text tables to SNIRF 1.1 as CW amplitude channels without filtering, resampling or rescaling.",
+  "title": "Learning States (fNIRS recordings)",
+  "description": "Raw fNIRS recordings from 18 participants working through an electrocardiogram lesson in a Jupyter Notebook, converted to BIDS-NIRS (SNIRF) from the public Learning States release. Each recording has four channels (660 and 860 nm at two forehead sensors) sampled at 100 Hz, totalling about 10 hours. The data support research on learning and cognitive states during human-computer interaction. This is Dataset 3 of the Cognitive Lab paper.",
+  "methods_description": "Participants completed a lesson on the electrocardiogram in a Jupyter Notebook with open-ended questions, and text and images were blurred until the mouse hovered over them. fNIRS was recorded with a PLUX biosignalsplux device with two sensors (AF7 and AF8) at 100 Hz, using wavelengths of 660 and 860 nm and a 2 cm source-detector distance. Afterwards participants labelled their own learning states while watching a video of their session.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,20 +24,19 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "cognitive processes"
     },
     {
       "term": "learning states"
     },
     {
-      "term": "biosignals"
+      "term": "human-computer interaction"
     },
     {
-      "term": "wearable sensors"
+      "term": "cognitive processes"
+    },
+    {
+      "term": "biosignals"
     }
   ],
   "related_identifiers": [
@@ -77,6 +76,7 @@
     "1.33 GB (242 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f94c4af95a48797ef24129f498a65b4e74efd07a53d9cbcec16f9ff5c2474c79"
+  "source_hash": "ba9b1a20d15d9b011cd9849317c73e3c3c53fcd78f4e5303e324338afe3a7705"
 }
