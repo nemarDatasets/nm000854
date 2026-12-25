@@ -1,4 +1,5 @@
 1.0.15 2026-12-02
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Expanded dataset_description.json Name and README title from 'Learning States' to 'Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset' matching the upstream paper (doi:10.1016/j.cmpb.2025.108863) and Figshare record.
   - Omitted biosignals.pickle and 115 redundant raw source files from sourcedata/figshare_28194431/.
   - Removed stale no-licence boilerplate and updated sourcedata/README.
