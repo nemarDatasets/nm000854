@@ -94,7 +94,7 @@
  "size_gb": "3.93",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 234 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/28194431",
+ "local_path": "/path/to/project/fnirs500-20261103/data/figshare/28194431",
  "mirrors": "10.6084/m9.figshare.28194431 (DataCite related)",
  "flags": "check: text mentions animals (mouse)",
  "notes": "none",

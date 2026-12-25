@@ -1,10 +1,10 @@
 {
-  "TaskName": "unknown",
+  "TaskName": "learningstates",
   "SamplingFrequency": 100.0,
   "NIRSChannelCount": 4,
   "NIRSSourceOptodeCount": 2,
   "NIRSDetectorOptodeCount": 2,
-  "RecordingDuration": 1767.32,
+  "RecordingDuration": 2090.14,
   "RecordingType": "continuous",
   "FactsProvenance": {
     "wavelengths": {
@@ -15,7 +15,7 @@
       "Confidence": "device-spec",
       "Source": "https://www.creact.co.jp/measure/bio/biosignalsplux/file/fNIRS_Datasheet_new.pdf",
       "Quote": "> Infrared emitter* >Peak emission: 860nm ... > Red emitter* >Peak emission: 660nm",
-      "Note": "datasheet REV B (FNIRS09022022, Feb 2022, before the recording); recording date 2023-04 (D3_S10 first Timestamp). PLUX biosignalsplux fNIRS sensor datasheets REV A (FNIRS25102017) and REV B (FNIRS09022022) both: infrared 860 nm, red 660 nm. Sister record D2 (figshare 28188143, same Cognitive Lab, same 'two biosignalsplux devices' and identical wording '(24 bits in the case of fNIRS)') and its paper (Sensors 2022, PMC9183003) state 660/860 nm, so the 24-bit wording does not indicate the later 950 nm sensor. Rejected: 660/950 nm (current PLUX fNIRS Pioneer product page, date of introduction unknown, no link to this lab's hardware)."
+      "Note": "datasheet REV B (FNIRS09022022, Feb 2022, before the recording). PLUX biosignalsplux fNIRS sensor datasheets REV A (FNIRS25102017) and REV B (FNIRS09022022) both: infrared 860 nm, red 660 nm. Sister record D2 (figshare 28188143, same Cognitive Lab, same 'two biosignalsplux devices' and identical wording '(24 bits in the case of fNIRS)') and its paper (Sensors 2022, PMC9183003) state 660/860 nm, so the 24-bit wording does not indicate the later 950 nm sensor. Rejected: 660/950 nm (current PLUX fNIRS Pioneer product page, date of introduction unknown, no link to this lab's hardware)."
     },
     "sampling_frequency": {
       "Value": 100,
@@ -47,5 +47,6 @@
   "Manufacturer": "PLUX",
   "ManufacturersModelName": "biosignalsplux (fNIRS sensor)",
   "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to F7, F8, over dorsolateral prefrontal cortex (see README)",
-  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.",
+  "TaskDescription": "Self-paced ECG lesson in a Jupyter Notebook with open-ended questions (source record, section 3.1)."
 }

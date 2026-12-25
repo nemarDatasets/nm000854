@@ -3,7 +3,7 @@
     "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
   },
   "sex": {
-    "Description": "Sex of the participant, from the release file sourcedata/figshare_28194431/D3_subject-info.csv (column 'Gender *'); codes as defined by the file's footnote '* F: female, M: male'; values given as '?' in the file are n/a",
+    "Description": "Sex of the participant, from the source file D3_subject-info.csv (column 'Gender *'; footnote '* F: female, M: male'); '?' in that file is given as n/a",
     "Levels": {
       "F": "female",
       "M": "male"

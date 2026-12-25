@@ -1,121 +1,80 @@
-# Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset
+# Learning States (fNIRS recordings)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+Raw functional near-infrared spectroscopy (fNIRS) recordings from 18 participant folders of the public "Learning States" release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release and paper.
 
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cmpb.2025.108863-blue)](https://doi.org/10.1016/j.cmpb.2025.108863)
+**Before use:** sub-01 and sub-17 hold the same recording. See "Duplicate recording in the source".
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Overview
 
-## Original description (repository metadata, shortened)
-
-3. Learning statesWhile executing the proposed tasks, the participants’ physiological signals were monitored using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz a resolution of 16 bits (24 bits in the case of fNIRS). Six different [...]
-
-
-## Citation and contact
-
-Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Learning States". https://figshare.com/articles/dataset/Learning_States/28194431. This deposit is a signal-identical BIDS conversion of that release.
+- 18 participants, 18 SNIRF recordings (one per participant), no sessions.
+- 4 channels per recording: raw light intensity at 660 and 860 nm for two sensors (AF7 and AF8).
+- Sampling rate 100 Hz; 10.069 h in total, counting the duplicated recording twice.
 
 ## Source
 
-- Repository: figshare (figshare:28194431)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.28194431.v1
-- URL: https://figshare.com/articles/dataset/Learning_States/28194431
-- Creators (repository metadata): Varandas, Rui; Silveira, Inês; Gamboa, Hugo
-- Publication year: 2025
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1016/j.cmpb.2025.108863 (Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation) [paper link (confirmed, repo)]
+- Record: "Learning States", https://figshare.com/articles/dataset/Learning_States/28194431/1
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.28194431.v1 (version 1, 2025)
+- Creators: Rui Varandas, Inês Silveira, Hugo Gamboa
+- Licence stated by the source: CC-BY-4.0. This dataset is distributed under the same licence (see `LICENSE`).
+- Paper: "Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation", https://doi.org/10.1016/j.cmpb.2025.108863. This release is Dataset 3 of the paper.
 
+## What was converted
 
-## Licence and ethics status (2026-12-01)
+Only the fNIRS signal files were converted, one per participant (18 files). The following stay at the source and are not included:
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
-- Ethics approvals recorded in dataset_description.json: Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed..
+- EEG, ECG, EDA, respiration, accelerometer and push-button data;
+- keyboard, mouse and screenshot data;
+- questionnaires (initial status and final survey);
+- the self-reported learning-state labels.
 
+No other signal is embedded in the SNIRF files.
 
-## At a glance
+## Task
 
-- 18 participant(s); 18 SNIRF recording(s); task(s): unknown; device (sidecar): PLUX biosignalsplux (fNIRS sensor); sampling 100.0 Hz (conversion is signal-identical; details in Conversion below).
+Participants worked through a lesson on the electrocardiogram in a Jupyter Notebook. The lesson had open-ended questions that asked them to recall and apply what they had read. Text and images were blurred until the participant moved the mouse over them, so that reading could be tracked.
 
-## Contents of this copy
+After the session, participants watched a video of their screen, face and signals and labelled their own state as neutral, interest/flow, surprise, boredom, distraction, confusion, eureka or frustration.
 
-- Recordings converted: 18 of 18 selected (table files in the release); subjects: 18; total duration: 10.069 h.
-- fNIRS recording files found by the census, by format: {'table': 18}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 52, 'pickle': 1, 'ds_store': 1}. They stay available from the source repository.
-- Tasks (BIDS task labels): unknown.
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 72}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 18 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
-- Census value, age range: 18-28 years (source: metadata/paper text).
-- Census value, sex split: 13 F (source: metadata/paper text).
-
-## Conversion
-
-- signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. Source/detector indices of each column are the transmitter/receiver pairs stated by the release; no positions are stored (optodes n/a).
-- PLUX biosignalsplux fNIRS export: space-separated text, header 'Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8', one row per sample at 100 Hz; raw red (660 nm) and infrared (860 nm) light intensity of two sensors (AF7, AF8).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: source/detector of each column as stated by the release (dataset config); time = sample index / 100 Hz (stated by the release (see Data provenance: sampling_frequency)).
-
-## Data provenance
-
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Wavelengths (nm) | 660, 860 | https://www.creact.co.jp/measure/bio/biosignalsplux/file/fNIRS_Datasheet_new.pdf | > Infrared emitter* >Peak emission: 860nm ... > Red emitter* >Peak emission: 660nm | device-spec |
-| Sampling frequency (Hz) | 100 | https://api.figshare.com/v2/articles/28194431 | two biosignalsplux devices ... with a sampling frequency of 100 Hz a resolution of 16 bits (24 bits in the case of fNIRS) | stated |
-| Device | PLUX biosignalsplux fNIRS sensor (2 sensors) | figshare figshare_28194431 | two biosignalsplux devices from PLUX Wireless Biosignals | stated |
-| Channel kinds | raw intensity: red (660 nm), infrared (860 nm) per sensor | file header | Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8 | stated |
-| Channel layout | space-separated, header; col0 Timestamp (Unix s, not used), then red_AF7, inf... | file header | Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8 | stated |
-
-- Flag: Wavelengths (nm) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Wavelengths (nm): datasheet REV B (FNIRS09022022, Feb 2022, before the recording); recording date 2023-04 (D3_S10 first Timestamp). PLUX biosignalsplux fNIRS sensor datasheets REV A (FNIRS25102017) and REV B (FNIRS09022022) both: infrared 860 nm, red 660 nm. Sister record D2 (figshare 28188143, same Cognitive Lab, same 'two biosignalsplux devices' and identical wording '(24 bits in the case of fNIRS)') and its p...
-- Sampling frequency (Hz): Timestamp column agrees (census)
-- Channel kinds: figshare: 'fNIRS (not converted to oxi and deoxiHb)'
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
+The BIDS task label is `learningstates`.
 
 ## Events
 
-- 0 events over all runs.
-- The fNIRS files of this release carry no event markers.
+No condition labels or event markers are kept, and there are no events.tsv files. The learning-state labels and push-button files are at the source. The source Timestamp column was not converted, because it encodes recording dates; time in the SNIRF files is the sample index divided by 100 Hz.
 
-## Known gaps
+## Duplicate recording in the source
 
-- Timestamp column is host Unix epoch time with repeated values; not used as the time vector (time = sample index / 100 Hz) and not converted (it encodes recording dates).
-- signal unit not stated -> n/a.
-- description places the sensors 'around F7 and F8' while the columns say AF7/AF8; column labels kept.
-- events: task timing is in D2_S<k>_PB.txt / PB_description.json (push-button), not mapped; other modalities (EEG, ECG, EDA, RIP, ACC, keyboard/mouse) not converted.
-- no probe geometry beyond the two site labels.
-- wavelengths 660/860 nm are from the PLUX datasheet of the recording period (device-spec), not stated by this release; the current PLUX product page lists infrared 950 nm.
+The source files `D3_S1_fNIRS.txt` and `D3_S17_fNIRS.txt` are identical (same MD5 checksum on figshare). sub-01 and sub-17 therefore hold the same data, and the 18 recordings contain 17 distinct signals. The source does not say which participant the signal belongs to. Leave out both, or keep only one, in any analysis across participants.
 
-## Source data, code and quality checks (version 1.0.1)
+## Participants
 
-- sourcedata/figshare_28194431/: provenance and manifest files from the source release (redundant raw exports and biosignals.pickle omitted; available at https://doi.org/10.6084/m9.figshare.28194431.v1) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.cmpb.2025.108863
+- The source record reports 18 volunteers, 13 of them female, aged 18 to 28 (mean 21.7, SD 3.2), all right-handed.
+- `participants.tsv` gives sex from the source participant file: 12 F, 4 M and 2 n/a (unknown in that file). Ages are given only as the summary above.
 
-## Paper and verification
+## Ethics
 
-- Paper: Inês Silveira (first author) (2025). Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation. Computer Methods and Programs in Biomedicine. https://doi.org/10.1016/j.cmpb.2025.108863
-- Association with this dataset: confirmed (data statement: figshare 'Learning States' record = Dataset 3 (LS) of the paper / deposit ReferencesAndLinks figshare 10.6084/m9.figshare.28194431.v1 and https: [...]; N: Dataset 3: 18 participants / deposit 18 sub-* folders, 18 recordings; task: interactive Jupyter Notebook lesson with learning-state self-reports / deposit TaskName unknown; device: PLUX biosignalsplux fNIRS sensor, 660/860 nm, 2 cm, 100 Hz, around F7/F8 / deposit PLUX export, red/infrared at AF7/AF8 labels, 100 Hz, 2 pairs; authors: Inês Silveira (first author), Varandas R., Gamboa H. / deposit Authors: Varandas, Rui; Silveira, Inês; Gamboa, Hugo).
-- Checked against this deposit at commit f892a7b4749e (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
-- Agrees (3): device.sampling_rate_hz (100); device.wavelengths_nm (660, 860); participants.n (18).
-- Filled in from the paper (4): Manufacturer = PLUX in *_nirs.json (18 files) (doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4); ManufacturersModelName = biosignalsplux (fNIRS sensor) in *_nirs.json (18 files) (doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to F7, F8, over dorsolateral prefrontal cortex (see README) in *_nirs.json (18 files) (doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4; rule: descriptive); EthicsApprovals = Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee o [...] in dataset_description.json (doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.sd_distance_mm (20); placement.regions (dorsolateral prefrontal cortex); participants.age_mean (21.7); participants.age_sd (3.2); participants.age_range (18, 28); participants.age_unit (years); participants.population (adults).
-- Disagrees (0): nothing.
-- Ethics (paper): "Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed." (doi:10.6084/m9.figshare.28194431.v1, record > description (Abstract), paragraph 4); consent: "Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed.".
+The source record states: "Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed."
 
-## Overlap, identical recordings and missing values (checked 2026-11-28)
-- Identical recordings inside this dataset: 1 groups (2 files) hold exactly the same data values under different labels (for example sub-01_task-unknown = sub-17_task-unknown); all groups are listed in code/identical_recordings.tsv. The converter writes one output per source file and compared every output with its source file (equal), so these files have identical content in the release; which label is the right one is not known.
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 18 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+## Recording details
+
+| Item | Value | Basis |
+|---|---|---|
+| Device | PLUX biosignalsplux, two fNIRS sensors | source record |
+| Sampling rate | 100 Hz | source record |
+| Wavelengths | 660 and 860 nm | paper; manufacturer datasheet |
+| Source-detector distance | 2 cm | paper |
+| Placement | around F7 and F8 (record); columns named AF7 and AF8 (files) | source record and file headers |
+| Signal unit | n/a | not stated by the source |
+
+The record and the file headers name different positions. The column names were kept.
+
+## Conversion
+
+- Values were not filtered, resampled, cropped or rescaled. Each SNIRF file was read back and compared with its source file: samples and channel list were equal.
+- Participant labels follow the numbers in the source file names.
+- The release has no optode positions. `optodes.tsv` lists the optodes with n/a coordinates, and the SNIRF probe stores NaN.
+
+## File organization
+
+- `sub-<label>/nirs/`: recording (`_nirs.snirf`), sidecar (`_nirs.json`), channels, optodes and coordinate system.
+- `derivatives/neuralreport/`: automated signal-quality report (`report.html`, `summary.json`).
+- `code/`: conversion code, quality checks (`code/qc/`), comparison with the paper (`code/paper_match/`), list of identical recordings (`code/identical_recordings.tsv`) and a processing example (`code/processing/`).

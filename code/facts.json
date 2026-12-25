@@ -8,7 +8,7 @@
       "confidence": "device-spec",
       "source": "https://www.creact.co.jp/measure/bio/biosignalsplux/file/fNIRS_Datasheet_new.pdf",
       "quote": "> Infrared emitter* >Peak emission: 860nm ... > Red emitter* >Peak emission: 660nm",
-      "note": "datasheet REV B (FNIRS09022022, Feb 2022, before the recording); recording date 2023-04 (D3_S10 first Timestamp). PLUX biosignalsplux fNIRS sensor datasheets REV A (FNIRS25102017) and REV B (FNIRS09022022) both: infrared 860 nm, red 660 nm. Sister record D2 (figshare 28188143, same Cognitive Lab, same 'two biosignalsplux devices' and identical wording '(24 bits in the case of fNIRS)') and its paper (Sensors 2022, PMC9183003) state 660/860 nm, so the 24-bit wording does not indicate the later 950 nm sensor. Rejected: 660/950 nm (current PLUX fNIRS Pioneer product page, date of introduction unknown, no link to this lab's hardware)."
+      "note": "datasheet REV B (FNIRS09022022, Feb 2022, before the recording). PLUX biosignalsplux fNIRS sensor datasheets REV A (FNIRS25102017) and REV B (FNIRS09022022) both: infrared 860 nm, red 660 nm. Sister record D2 (figshare 28188143, same Cognitive Lab, same 'two biosignalsplux devices' and identical wording '(24 bits in the case of fNIRS)') and its paper (Sensors 2022, PMC9183003) state 660/860 nm, so the 24-bit wording does not indicate the later 950 nm sensor. Rejected: 660/950 nm (current PLUX fNIRS Pioneer product page, date of introduction unknown, no link to this lab's hardware)."
     },
     "sampling_frequency": {
       "value": 100,

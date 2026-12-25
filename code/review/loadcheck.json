@@ -6,7 +6,7 @@
   {
    "file": "sub-01/nirs/sub-01_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-01_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-01_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -34,7 +34,7 @@
   {
    "file": "sub-02/nirs/sub-02_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-02_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-02_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -62,7 +62,7 @@
   {
    "file": "sub-03/nirs/sub-03_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-03_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-03_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -90,7 +90,7 @@
   {
    "file": "sub-04/nirs/sub-04_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-04_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-04_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -118,7 +118,7 @@
   {
    "file": "sub-05/nirs/sub-05_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-05_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-05_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -146,7 +146,7 @@
   {
    "file": "sub-06/nirs/sub-06_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-06_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-06_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -174,7 +174,7 @@
   {
    "file": "sub-07/nirs/sub-07_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-07_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-07_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -202,7 +202,7 @@
   {
    "file": "sub-08/nirs/sub-08_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-08_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-08_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -230,7 +230,7 @@
   {
    "file": "sub-09/nirs/sub-09_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-09_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-09_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -258,7 +258,7 @@
   {
    "file": "sub-10/nirs/sub-10_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-10_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-10_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -286,7 +286,7 @@
   {
    "file": "sub-11/nirs/sub-11_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-11_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-11_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -314,7 +314,7 @@
   {
    "file": "sub-12/nirs/sub-12_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-12_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-12_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -342,7 +342,7 @@
   {
    "file": "sub-13/nirs/sub-13_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-13_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-13_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -370,7 +370,7 @@
   {
    "file": "sub-14/nirs/sub-14_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-14_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-14_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -398,7 +398,7 @@
   {
    "file": "sub-15/nirs/sub-15_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-15_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-15_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -426,7 +426,7 @@
   {
    "file": "sub-16/nirs/sub-16_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-16_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-16_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -454,7 +454,7 @@
   {
    "file": "sub-17/nirs/sub-17_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-17_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-17_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
@@ -482,7 +482,7 @@
   {
    "file": "sub-18/nirs/sub-18_task-unknown_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-18_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/b",
+    "Did not find any events.tsv associated with sub-18_task-unknown.\n\nThe search strings were:\n/path/to/project",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 4,
