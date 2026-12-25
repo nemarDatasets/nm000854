@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Learning States (fNIRS recordings)",
-  "description": "Raw fNIRS recordings from 18 participants working through an electrocardiogram lesson in a Jupyter Notebook, converted to BIDS-NIRS (SNIRF) from the public Learning States release. Each recording has four channels (660 and 860 nm at two forehead sensors) sampled at 100 Hz, totalling about 10 hours. The data support research on learning and cognitive states during human-computer interaction. This is Dataset 3 of the Cognitive Lab paper.",
-  "methods_description": "Participants completed a lesson on the electrocardiogram in a Jupyter Notebook with open-ended questions, and text and images were blurred until the mouse hovered over them. fNIRS was recorded with a PLUX biosignalsplux device with two sensors (AF7 and AF8) at 100 Hz, using wavelengths of 660 and 860 nm and a 2 cm source-detector distance. Afterwards participants labelled their own learning states while watching a video of their session.",
+  "title": "Learning States (Varandas et al., 2025)",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 18 participants who worked through a Jupyter Notebook lesson on the electrocardiogram. Two forehead sensors (AF7 and AF8) recorded light intensity at 660 and 860 nm at 100 Hz. The data are the BIDS-NIRS (SNIRF) conversion of Dataset 3 from the Cognitive Lab release, which studies learning states during a computer-based task. Two recordings (sub-01 and sub-17) are identical in the source.",
+  "methods_description": "fNIRS was recorded with a PLUX biosignalsplux device with two sensors, each at 660 and 860 nm, a 2 cm source-detector distance and a 100 Hz sampling rate. Participants completed an interactive ECG lesson in a Jupyter Notebook with text and images blurred until the mouse hovered over them. Afterwards they labelled their own learning states while watching a video of their session. Source files were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,6 +27,11 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+    },
+    {
       "term": "learning states"
     },
     {
@@ -34,9 +39,6 @@
     },
     {
       "term": "cognitive processes"
-    },
-    {
-      "term": "biosignals"
     }
   ],
   "related_identifiers": [
@@ -86,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ba9b1a20d15d9b011cd9849317c73e3c3c53fcd78f4e5303e324338afe3a7705"
+  "source_hash": "187a1ef52e7a251e6bb4848dcd3c977c7153a81d980d125a6e298d395986396d"
 }
