@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Learning States (Varandas et al., 2025)",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 18 participants who worked through a Jupyter Notebook lesson on the electrocardiogram. Two forehead sensors (AF7 and AF8) recorded light intensity at 660 and 860 nm at 100 Hz. The data are the BIDS-NIRS (SNIRF) conversion of Dataset 3 from the Cognitive Lab release, which studies learning states during a computer-based task. Two recordings (sub-01 and sub-17) are identical in the source.",
-  "methods_description": "fNIRS was recorded with a PLUX biosignalsplux device with two sensors, each at 660 and 860 nm, a 2 cm source-detector distance and a 100 Hz sampling rate. Participants completed an interactive ECG lesson in a Jupyter Notebook with text and images blurred until the mouse hovered over them. Afterwards they labelled their own learning states while watching a video of their session. Source files were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 18 participants who worked through an interactive electrocardiogram lesson in a Jupyter Notebook. Participants later labelled their own learning states, such as interest/flow, boredom, confusion and frustration. Recordings were made with two PLUX biosignalsplux sensors (AF7 and AF8) at 100 Hz and are converted to BIDS-NIRS (SNIRF). This is Dataset 3 of the Cognitive Lab dataset paper.",
+  "methods_description": "fNIRS was recorded with two PLUX biosignalsplux sensors at 100 Hz. Each sensor gave raw light intensity at 660 and 860 nm, with a 2 cm source-detector distance. Participants completed a lesson on the electrocardiogram in a Jupyter Notebook in which text and images stayed blurred until the mouse hovered over them. Afterwards they labelled their own states while watching a video of their screen, face and signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,18 +27,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+      "term": "learning states"
     },
     {
-      "term": "learning states"
+      "term": "cognitive processes"
     },
     {
       "term": "human-computer interaction"
     },
     {
-      "term": "cognitive processes"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -88,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "187a1ef52e7a251e6bb4848dcd3c977c7153a81d980d125a6e298d395986396d"
+  "source_hash": "e985ba3fc195518ba661cc9f4216bac492146fd839fa6f6a4d22c156463f8395"
 }
