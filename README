@@ -77,4 +77,4 @@ The record and the file headers name different positions. The column names were 
 
 - `sub-<label>/nirs/`: recording (`_nirs.snirf`), sidecar (`_nirs.json`), channels, optodes and coordinate system.
 - `derivatives/neuralreport/`: automated signal-quality report (`report.html`, `summary.json`).
-- `code/`: conversion code, quality checks (`code/qc/`), comparison with the paper (`code/paper_match/`), list of identical recordings (`code/identical_recordings.tsv`) and a processing example (`code/processing/`).
+- `code/`: conversion code, quality checks (`code/qc/`), comparison with the paper (`internal paper-match directory (removed)`), list of identical recordings (`code/identical_recordings.tsv`) and a processing example (`code/processing/`).
