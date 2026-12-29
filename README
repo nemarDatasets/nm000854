@@ -1,4 +1,4 @@
-# Learning States (Varandas et al., 2025)
+# Learning States (Varandas et al., 2025): frontal fNIRS during a digital lesson
 
 Raw functional near-infrared spectroscopy (fNIRS) recordings from 18 participant folders of the public "Learning States" release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release and paper.
 
@@ -39,7 +39,7 @@ The BIDS task label is `learningstates`.
 
 ## Events
 
-No condition labels or event markers are kept, and there are no events.tsv files. The learning-state labels and push-button files are at the source. The source Timestamp column was not converted, because it encodes recording dates; time in the SNIRF files is the sample index divided by 100 Hz.
+No condition labels or event markers are kept, and there are no events.tsv files. The learning-state labels and push-button files are at the source. Time in the SNIRF files is the sample index divided by 100 Hz.
 
 ## Duplicate recording in the source
 

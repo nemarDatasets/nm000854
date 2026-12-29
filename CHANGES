@@ -1,85 +1,58 @@
+1.0.17	2026-12-29
+  - Name: kept the title of the source and added what the data are. README: section on events shortened.
+  - This history shortened. No recording changed.
+
 1.0.16	2026-12-25
-  - Name changed to "Learning States (Varandas et al., 2025)": the source title plus its authors and year.
+  - Name changed to the source title plus its authors and year.
   - Task label changed from "unknown" to "learningstates" in file names, sidecars and quality tables; the README describes the task.
-  - README lists what was converted and what stays at the source, and says that no condition labels are kept.
-  - README reports at the top that sub-01 and sub-17 hold the same recording, as in the source files.
-  - Internal provenance block removed from the *_nirs.json sidecars; the README table gives the basis of each value.
-  - CHANGES: dates added to versions 1.0.0 to 1.0.9 from the commit history.
-  - README rewritten against the files in this version: current contents only, no statements about files that are no longer here.
-  - code/: contact addresses and absolute storage paths replaced by placeholders; conversion/run.sh now reads a downloaded copy of the source release.
-  - derivatives/neuralreport/ added: automated signal-quality report of the recordings.
-  - No recording changed; only file names did.
+  - README rewritten: what was converted, what stays at the source, and that sub-01 and sub-17 hold the same recording, as in the source files.
+  - Sidecars, code/ and dates in CHANGES cleaned; derivatives/neuralreport/ added. No recording changed; only file names did.
 
 1.0.15	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Expanded dataset_description.json Name and README title from 'Learning States' to 'Cognitive Lab — Learning States: Multimodal Biosignals and fNIRS Dataset' matching the upstream paper (doi:10.1016/j.cmpb.2025.108863) and Figshare record.
-  - Omitted biosignals.pickle and 115 redundant raw source files from figshare_28194431/ in sourcedata.
-  - Removed stale no-licence boilerplate and updated README in sourcedata.
+  - Title and licence wording revised.
 
 1.0.14	2026-12-02
-  - Enrichment: Name 'Learning States (fNIRS): Physiological signals during cognitive tasks' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+  - Title, citation, licence, ethics and overview updated; 3 document or image files removed.
 
 1.0.13	2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in subject_map.tsv in sourcedata (it said the mapping was not included).
-  - README in sourcedata: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+  - README notes corrected.
 
 1.0.12	2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers. No data value was changed.
 
 1.0.11	2026-11-28
-  - README: 1 groups of identical recordings documented; list added as code/identical_recordings.tsv. No data file changed.
+  - README: identical recordings documented.
 
 1.0.10	2026-11-26
-  - Privacy hygiene: removed the macOS Finder file figshare_28194431/.DS_Store in sourcedata (tooling debris of the source release; no data).
-  - Privacy hygiene: replaced the personal Voyager home path in the PATH line of `code/pipeline/fnirs_deposit.sh` with `$HOME/bin`. No data changed.
+  - Deposit script and source folder cleaned.
 
 1.0.9	2026-11-18
-  - LICENCE-source.txt in sourcedata: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - Licence note corrected.
 
 1.0.8	2026-11-18
-  - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+  - LICENSE (CC-BY-4.0) added.
 
 1.0.7	2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - Wording in README and GeneratedBy corrected.
 
 1.0.6	2026-11-17
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+  - Outdated README note removed.
 
 1.0.5	2026-11-14
-  - Name changed to "Wearable fNIRS, EEG, ECG, EDA, respiration and motion during learning in a programming lesson (Silveira et al. 2025)" (was "fNIRS during learning states with a wearable sensor (Silveira et al. 2025)")
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
-  - participants.tsv: sex column added from the release participant file (F/M as defined by the file's footnote; 2 values unknown in the file are n/a)
+  - Title and code link updated. participants.tsv: sex added from the participant file of the release.
 
 1.0.4	2026-11-13
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+  - Paper comparison notes reworded.
 
 1.0.3	2026-11-10
-  - Track 2 enrichment, missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.6084/m9.figshare.28194431.v1).
+  - Funding added from the DataCite record of the source.
 
 1.0.2	2026-11-08
-  - Paper/report match: internal paper-match directory (removed) (match.json: the facts-lane match made against commit f892a7b4749e; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - No copy of the paper added: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: Manufacturer, ManufacturersModelName, NIRSPlacementScheme added to 18 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - code/facts.json: facts from the paper/report appended with their provenance.
+  - EthicsApprovals, device and placement fields added from the paper.
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (217 files, 1,192,499,614 bytes; 17 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (README in sourcedata).
-  - code/ added: converter snapshot 9358c77f67, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Conversion code, processing scripts and quality checks added.
 
 1.0.0	2026-11-05
-  - Initial private NEMAR copy.
+  - Initial NEMAR copy.

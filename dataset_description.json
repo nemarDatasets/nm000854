@@ -1,5 +1,5 @@
 {
-  "Name": "Learning States (Varandas et al., 2025)",
+  "Name": "Learning States (Varandas et al., 2025): frontal fNIRS during a digital lesson",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -35,5 +35,5 @@
   "Funding": [
     "Fundação para a Ciência e Tecnologia, PD/BDE/150304/2019"
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }
