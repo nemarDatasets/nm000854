@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Learning States (Varandas et al., 2025): frontal fNIRS during a digital lesson",
-  "description": "Raw frontal functional near-infrared spectroscopy (fNIRS) recordings from 18 participants who worked through a digital lesson on the electrocardiogram in a Jupyter Notebook. Each recording has four channels (660 and 860 nm at two frontal sensors, AF7 and AF8) sampled at 100 Hz. The data are the fNIRS part of the Learning States release (Dataset 3 of the Cognitive Lab paper), converted to BIDS-NIRS in SNIRF format. Two recordings (sub-01 and sub-17) are identical in the source.",
-  "methods_description": "fNIRS was recorded with a PLUX biosignalsplux device with two sensors over the frontal region (named AF7 and AF8), at 100 Hz, 660 and 860 nm wavelengths and a 2 cm source-detector distance. Participants completed a lesson on the electrocardiogram in a Jupyter Notebook with text and images blurred until hovered over with the mouse. Afterwards they labelled their own learning states while watching a video of their session. Source files were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "Raw frontal functional near-infrared spectroscopy (fNIRS) recordings from 18 participants who worked through a digital lesson on the electrocardiogram in a Jupyter Notebook. Each recording has four channels (660 and 860 nm at two sensors, AF7 and AF8) sampled at 100 Hz. The data are a BIDS-NIRS (SNIRF) conversion of the public Learning States release, which is Dataset 3 of the Cognitive Lab paper. Source files for participants 1 and 17 are identical.",
+  "methods_description": "Participants completed a lesson on the electrocardiogram in a Jupyter Notebook, with text and images blurred until the mouse hovered over them to track reading. Frontal fNIRS was recorded with a PLUX biosignalsplux device with two sensors (660 and 860 nm, 2 cm source-detector distance) at 100 Hz. Afterwards, participants labelled their own learning states while watching a video of their session. Only the raw fNIRS signals were converted to SNIRF, without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9800f37c063ee41bd6983ae827874290103d066450489061b3a2dc9b71d2208d"
+  "source_hash": "0e949e7560ceb916a0898bebec50fdcb57fcbd993647fbd1b407877b078232f8"
 }
